@@ -1,0 +1,14 @@
+{
+  "name": "portal-informatica-v5",
+  "version": "5.0.0",
+  "private": true,
+  "description": "Atividade acadêmica: gravação, leitura e exclusão de registros JSON com Express, EJS e fs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ejs": "^3.1.10"
+  }
+}

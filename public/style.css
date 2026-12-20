@@ -1,0 +1,133 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #0f172a;
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #0f172a;
+    color: white;
+    padding: 25px 0;
+    border-bottom: 4px solid #2563eb;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 18px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background-color: #2563eb;
+    color: white;
+}
+
+main.container {
+    flex: 1;
+    background-color: white;
+    padding: 40px;
+    margin: 35px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    font-size: 30px;
+    margin-top: 0;
+}
+
+p {
+    color: #475569;
+}
+
+.brand {
+    color: white;
+}
+
+a {
+    color: #2563eb;
+}
+
+.link {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.link:hover {
+    background-color: #1d4ed8;
+}
+
+footer {
+    background-color: #0f172a;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+@media (max-width: 600px) {
+    main.container {
+        padding: 20px;
+    }
+
+    nav {
+        gap: 8px;
+    }
+
+    .brand {
+        font-size: 24px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+
+/* Atividade 4: registros lidos dos arquivos JSON. */
+.registro-card {
+    border-left: 4px solid #2563eb;
+    overflow-wrap: anywhere;
+}
+
+.registro-mensagem {
+    white-space: pre-wrap;
+}
